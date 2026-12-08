@@ -2,6 +2,7 @@ import Image from "next/image";
 import heroPhone from "../../public/hero-phone.png";
 import ForestScene from "@/components/ForestScene";
 import SiteFooter from "@/components/SiteFooter";
+import PhoneTilt from "@/components/PhoneTilt";
 
 function GooglePlayIcon() {
   return (
@@ -22,23 +23,40 @@ function AppleIcon() {
   );
 }
 
-function StoreButton({
-  icon,
-  store,
-}: {
-  icon: React.ReactNode;
-  store: string;
-}) {
+const PLAY_URL = "https://play.google.com/store/apps/details?id=com.oneminutejournal";
+
+function PlayButton() {
+  return (
+    <a
+      href={PLAY_URL}
+      target="_blank"
+      rel="noopener noreferrer"
+      className="cta-btn group flex w-full items-center gap-3 rounded-2xl px-6 py-4 text-left sm:w-auto sm:min-w-[250px]"
+    >
+      <span className="cta-icon flex h-11 w-11 items-center justify-center rounded-xl bg-white/95">
+        <GooglePlayIcon />
+      </span>
+      <span className="flex-1 leading-tight">
+        <span className="block text-[11px] font-semibold uppercase tracking-[0.16em] text-[#0f2a1b]/70">Get it free on</span>
+        <span className="block text-xl font-bold text-[#0f2a1b]">Google Play</span>
+      </span>
+      <svg viewBox="0 0 24 24" className="cta-arrow h-6 w-6 text-[#0f2a1b]" aria-hidden="true">
+        <path fill="none" stroke="currentColor" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+      </svg>
+    </a>
+  );
+}
+
+function AppStoreSoon() {
   return (
     <div
-      role="button"
       aria-disabled="true"
-      className="store-btn flex w-full items-center gap-3 rounded-2xl px-5 py-3 text-left sm:w-auto sm:min-w-[220px]"
+      className="store-btn flex w-full items-center gap-3 rounded-2xl px-5 py-4 text-left sm:w-auto sm:min-w-[220px]"
     >
-      {icon}
+      <AppleIcon />
       <div className="flex-1 leading-tight">
         <div className="text-[11px] uppercase tracking-[0.14em] text-cream-faint">Coming soon on</div>
-        <div className="text-lg font-semibold text-cream">{store}</div>
+        <div className="text-lg font-semibold text-cream">App Store</div>
       </div>
     </div>
   );
@@ -51,12 +69,14 @@ function PhoneHero() {
         aria-hidden="true"
         className="absolute inset-x-8 top-10 bottom-10 rounded-full bg-[#9fd6ac] opacity-30 blur-3xl"
       />
-      <Image
-        src={heroPhone}
-        alt="1 Min Journal on a phone: a saved reflection card reading “Today was an amazing day that I spent with my father.”"
-        priority
-        className="relative z-10 h-auto w-full drop-shadow-[0_40px_60px_rgba(0,0,0,0.55)]"
-      />
+      <PhoneTilt>
+        <Image
+          src={heroPhone}
+          alt="1 Min Journal on a phone: a saved reflection card reading “Today was an amazing day that I spent with my father.”"
+          priority
+          className="relative z-10 h-auto w-full drop-shadow-[0_40px_60px_rgba(0,0,0,0.55)]"
+        />
+      </PhoneTilt>
     </div>
   );
 }
@@ -93,8 +113,8 @@ export default function Home() {
             className="rise mt-9 flex w-full max-w-md flex-col gap-3 sm:w-auto sm:max-w-none sm:flex-row"
             style={{ animationDelay: "0.24s" }}
           >
-            <StoreButton icon={<GooglePlayIcon />} store="Google Play" />
-            <StoreButton icon={<AppleIcon />} store="App Store" />
+            <PlayButton />
+            <AppStoreSoon />
           </div>
 
           <PhoneHero />
