@@ -16,9 +16,9 @@ const lora = Lora({
 });
 
 export const metadata: Metadata = {
-  title: "1 Min Journal",
+  title: "60 Sec Journal",
   description:
-    "A calm, one-minute daily journal for Android. Capture how you feel, spot your patterns, keep it private.",
+    "A calm, 60-second daily journal for Android. Capture how you feel, spot your patterns, keep it private.",
 };
 
 export default function RootLayout({

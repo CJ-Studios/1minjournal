@@ -72,7 +72,7 @@ function PhoneHero() {
       <PhoneTilt>
         <Image
           src={heroPhone}
-          alt="1 Min Journal on a phone: a saved reflection card reading “Today was an amazing day that I spent with my father.”"
+          alt="60 Sec Journal on a phone: a saved reflection card reading “Today was an amazing day that I spent with my father.”"
           priority
           className="relative z-10 h-auto w-full drop-shadow-[0_40px_60px_rgba(0,0,0,0.55)]"
         />
@@ -89,7 +89,7 @@ export default function Home() {
         <ForestScene />
 
         <header className="relative z-10 mx-auto flex w-full max-w-5xl items-center justify-between px-6 pt-6">
-          <span className="font-serif text-lg tracking-wide text-cream">1 Min Journal</span>
+          <span className="font-serif text-lg tracking-wide text-cream">60 Sec Journal</span>
           <span className="text-xs uppercase tracking-[0.18em] text-cream-faint">Android</span>
         </header>
 

@@ -5,7 +5,7 @@ export default function SiteFooter() {
     <footer className="relative z-10 border-t border-line bg-ground">
       <div className="mx-auto flex max-w-5xl flex-col items-center gap-4 px-6 py-8 text-sm text-cream-faint sm:flex-row sm:justify-between">
         <div className="flex items-center gap-2">
-          <span className="font-serif text-base text-cream">1 Min Journal</span>
+          <span className="font-serif text-base text-cream">60 Sec Journal</span>
           <span aria-hidden="true">·</span>
           <span>&copy; {new Date().getFullYear()}</span>
         </div>

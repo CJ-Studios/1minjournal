@@ -4,8 +4,8 @@ import ForestScene from "@/components/ForestScene";
 import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
-  title: "Support · 1 Min Journal",
-  description: "Get help with the 1 Min Journal Android app.",
+  title: "Support · 60 Sec Journal",
+  description: "Get help with the 60 Sec Journal Android app.",
 };
 
 const SUPPORT_EMAIL = "purpleturtledev@gmail.com";
@@ -25,7 +25,7 @@ const FAQ = [
   },
   {
     q: "Is the app available on iPhone?",
-    a: "Not yet. 1 Min Journal is launching on Android first. An iOS version is planned.",
+    a: "Not yet. 60 Sec Journal is launching on Android first. An iOS version is planned.",
   },
 ];
 
@@ -37,7 +37,7 @@ export default function Support() {
 
         <header className="relative z-10 mx-auto flex w-full max-w-3xl items-center justify-between px-6 pt-6">
           <Link href="/" className="font-serif text-lg tracking-wide text-cream">
-            1 Min Journal
+            60 Sec Journal
           </Link>
           <Link href="/" className="text-sm text-cream-dim transition-colors hover:text-cream">
             &larr; Back home
@@ -52,7 +52,7 @@ export default function Support() {
           </p>
 
           <a
-            href={`mailto:${SUPPORT_EMAIL}?subject=1%20Min%20Journal%20support`}
+            href={`mailto:${SUPPORT_EMAIL}?subject=60%20Sec%20Journal%20support`}
             className="store-btn mt-8 inline-flex items-center gap-3 rounded-2xl px-5 py-3 !no-underline"
           >
             <span aria-hidden="true" className="text-2xl">✉️</span>

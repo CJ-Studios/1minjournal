@@ -4,8 +4,8 @@ import ForestScene from "@/components/ForestScene";
 import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy · 1 Min Journal",
-  description: "How 1 Min Journal handles your data.",
+  title: "Privacy Policy · 60 Sec Journal",
+  description: "How 60 Sec Journal handles your data.",
 };
 
 export default function PrivacyPolicy() {
@@ -16,7 +16,7 @@ export default function PrivacyPolicy() {
 
         <header className="relative z-10 mx-auto flex w-full max-w-3xl items-center justify-between px-6 pt-6">
           <Link href="/" className="font-serif text-lg tracking-wide text-cream">
-            1 Min Journal
+            60 Sec Journal
           </Link>
           <Link href="/" className="text-sm text-cream-dim transition-colors hover:text-cream">
             &larr; Back home
@@ -37,7 +37,7 @@ export default function PrivacyPolicy() {
               Introduction
             </h2>
             <p className="mb-4">
-              1 Min Journal (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) respects the privacy of our users (&ldquo;user&rdquo; or &ldquo;you&rdquo;). This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application 1 Min Journal. Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not use the application.
+              60 Sec Journal (&ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) respects the privacy of our users (&ldquo;user&rdquo; or &ldquo;you&rdquo;). This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile application 60 Sec Journal. Please read this privacy policy carefully. If you do not agree with the terms of this privacy policy, please do not use the application.
             </p>
             <div className="callout mb-4 rounded-r-xl p-4">
               <p className="font-semibold !text-cream">
