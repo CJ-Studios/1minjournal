@@ -25,6 +25,8 @@ function AppleIcon() {
 
 const PLAY_URL = "https://play.google.com/store/apps/details?id=com.oneminutejournal";
 
+const APP_STORE_URL = "https://apps.apple.com/us/app/60-sec-journal/id6814875379";
+
 function PlayButton() {
   return (
     <a
@@ -47,18 +49,20 @@ function PlayButton() {
   );
 }
 
-function AppStoreSoon() {
+function AppStoreButton() {
   return (
-    <div
-      aria-disabled="true"
+    <a
+      href={APP_STORE_URL}
+      target="_blank"
+      rel="noopener noreferrer"
       className="store-btn flex w-full items-center gap-3 rounded-2xl px-5 py-4 text-left sm:w-auto sm:min-w-[220px]"
     >
       <AppleIcon />
       <div className="flex-1 leading-tight">
-        <div className="text-[11px] uppercase tracking-[0.14em] text-cream-faint">Coming soon on</div>
+        <div className="text-[11px] uppercase tracking-[0.14em] text-cream-faint">Download on the</div>
         <div className="text-lg font-semibold text-cream">App Store</div>
       </div>
-    </div>
+    </a>
   );
 }
 
@@ -90,7 +94,7 @@ export default function Home() {
 
         <header className="relative z-10 mx-auto flex w-full max-w-5xl items-center justify-between px-6 pt-6">
           <span className="font-serif text-lg tracking-wide text-cream">60 Sec Journal</span>
-          <span className="text-xs uppercase tracking-[0.18em] text-cream-faint">Android</span>
+          <span className="text-xs uppercase tracking-[0.18em] text-cream-faint">iOS + Android</span>
         </header>
 
         <section className="relative z-10 mx-auto flex w-full max-w-5xl flex-1 flex-col items-center px-6 pb-24 pt-10 text-center sm:pt-16">
@@ -114,7 +118,7 @@ export default function Home() {
             style={{ animationDelay: "0.24s" }}
           >
             <PlayButton />
-            <AppStoreSoon />
+            <AppStoreButton />
           </div>
 
           <PhoneHero />

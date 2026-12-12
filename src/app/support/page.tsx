@@ -5,7 +5,7 @@ import SiteFooter from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
   title: "Support · 60 Sec Journal",
-  description: "Get help with the 60 Sec Journal Android app.",
+  description: "Get help with 60 Sec Journal for iPhone, iPad, and Android.",
 };
 
 const SUPPORT_EMAIL = "purpleturtledev@gmail.com";
@@ -25,7 +25,12 @@ const FAQ = [
   },
   {
     q: "Is the app available on iPhone?",
-    a: "Not yet. 60 Sec Journal is launching on Android first. An iOS version is planned.",
+    a: (
+      <>
+        Yes. 60 Sec Journal is available for iPhone and iPad on the{" "}
+        <a href="https://apps.apple.com/us/app/60-sec-journal/id6814875379">App Store</a>.
+      </>
+    ),
   },
 ];
 
